@@ -1,21 +1,18 @@
-# DAVV Connect
+# DAVV Connect — Image-free edition
 
-A browser-based front-end prototype built with HTML, CSS, JavaScript, and Bootstrap. It includes sign-in and onboarding screens, a home page, communities, departments, and notices.
+A calm, image-free refresh of the current DAVV Connect browser prototype. It keeps the sign-in and profile flow, dashboard, communities, department directory, and notices while using initials, interface icons, and CSS styling in place of photos and logo artwork.
 
 ## Open in VS Code
 
-1. In VS Code, choose File > Open Folder.
-2. Select this DAVV Connect folder.
+Choose File → Open Folder and select this folder.
 
 ## Run the site
 
-Use the Live Server extension and choose Open with Live Server on index.html.
-
-Or, from the VS Code terminal in this folder, run:
+Open index.html with Live Server, or run this from the project folder:
 
     python -m http.server 5500
 
-Then open http://localhost:5500/index.html in your browser. Bootstrap is loaded from a CDN, so an internet connection is needed for its styles and components.
+Then open http://localhost:5500/index.html. Bootstrap is loaded from a CDN, so an internet connection is needed for its layout and modal components.
 
 ## Project files
 
@@ -23,6 +20,5 @@ Then open http://localhost:5500/index.html in your browser. Bootstrap is loaded 
 - home.html, communities.html, departments.html, notices.html: app pages
 - app.js: page behavior and local demo data
 - style.css: visual styles and responsive layouts
-- img/: logo, banner, and event images
 
 The prototype stores demo accounts, groups, and chats in the browser. Notices and events are sample content; this folder does not connect to a university data service.
